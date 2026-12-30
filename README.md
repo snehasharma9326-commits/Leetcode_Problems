@@ -200,5 +200,6 @@ B.Tech CSE – Data Analytics Student
 | [0182-duplicate-emails](https://github.com/snehasharma9326-commits/Leetcode_Problems/tree/master/0182-duplicate-emails) |
 | [0183-customers-who-never-order](https://github.com/snehasharma9326-commits/Leetcode_Problems/tree/master/0183-customers-who-never-order) |
 | [0196-delete-duplicate-emails](https://github.com/snehasharma9326-commits/Leetcode_Problems/tree/master/0196-delete-duplicate-emails) |
+| [0197-rising-temperature](https://github.com/snehasharma9326-commits/Leetcode_Problems/tree/master/0197-rising-temperature) |
 | [3521-find-product-recommendation-pairs](https://github.com/snehasharma9326-commits/Leetcode_Problems/tree/master/3521-find-product-recommendation-pairs) |
 <!---LeetCode Topics End-->
