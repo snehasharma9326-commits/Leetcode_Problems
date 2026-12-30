@@ -71,6 +71,7 @@ B.Tech CSE – Data Analytics Student
 | [0012-integer-to-roman](https://github.com/snehasharma9326-commits/Leetcode_Problems/tree/master/0012-integer-to-roman) |
 | [0014-longest-common-prefix](https://github.com/snehasharma9326-commits/Leetcode_Problems/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/snehasharma9326-commits/Leetcode_Problems/tree/master/0020-valid-parentheses) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/snehasharma9326-commits/Leetcode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -115,6 +116,7 @@ B.Tech CSE – Data Analytics Student
 | [0217-contains-duplicate](https://github.com/snehasharma9326-commits/Leetcode_Problems/tree/master/0217-contains-duplicate) |
 | [0485-max-consecutive-ones](https://github.com/snehasharma9326-commits/Leetcode_Problems/tree/master/0485-max-consecutive-ones) |
 | [1572-matrix-diagonal-sum](https://github.com/snehasharma9326-commits/Leetcode_Problems/tree/master/1572-matrix-diagonal-sum) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/snehasharma9326-commits/Leetcode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3026-maximum-good-subarray-sum](https://github.com/snehasharma9326-commits/Leetcode_Problems/tree/master/3026-maximum-good-subarray-sum) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/snehasharma9326-commits/Leetcode_Problems/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 ## Linked List
@@ -142,6 +144,7 @@ B.Tech CSE – Data Analytics Student
 | [0012-integer-to-roman](https://github.com/snehasharma9326-commits/Leetcode_Problems/tree/master/0012-integer-to-roman) |
 | [0073-set-matrix-zeroes](https://github.com/snehasharma9326-commits/Leetcode_Problems/tree/master/0073-set-matrix-zeroes) |
 | [0217-contains-duplicate](https://github.com/snehasharma9326-commits/Leetcode_Problems/tree/master/0217-contains-duplicate) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/snehasharma9326-commits/Leetcode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3026-maximum-good-subarray-sum](https://github.com/snehasharma9326-commits/Leetcode_Problems/tree/master/3026-maximum-good-subarray-sum) |
 ## Matrix
 |  |
@@ -203,4 +206,8 @@ B.Tech CSE – Data Analytics Student
 | [0197-rising-temperature](https://github.com/snehasharma9326-commits/Leetcode_Problems/tree/master/0197-rising-temperature) |
 | [0511-game-play-analysis-i](https://github.com/snehasharma9326-commits/Leetcode_Problems/tree/master/0511-game-play-analysis-i) |
 | [3521-find-product-recommendation-pairs](https://github.com/snehasharma9326-commits/Leetcode_Problems/tree/master/3521-find-product-recommendation-pairs) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/snehasharma9326-commits/Leetcode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
