@@ -196,4 +196,5 @@ B.Tech CSE – Data Analytics Student
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/snehasharma9326-commits/Leetcode_Problems/tree/master/0175-combine-two-tables) |
+| [3521-find-product-recommendation-pairs](https://github.com/snehasharma9326-commits/Leetcode_Problems/tree/master/3521-find-product-recommendation-pairs) |
 <!---LeetCode Topics End-->
