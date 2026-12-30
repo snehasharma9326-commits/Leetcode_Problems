@@ -192,4 +192,8 @@ B.Tech CSE – Data Analytics Student
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/snehasharma9326-commits/Leetcode_Problems/tree/master/0074-search-a-2d-matrix) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/snehasharma9326-commits/Leetcode_Problems/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
