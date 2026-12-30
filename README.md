@@ -197,5 +197,6 @@ B.Tech CSE – Data Analytics Student
 | ------- |
 | [0175-combine-two-tables](https://github.com/snehasharma9326-commits/Leetcode_Problems/tree/master/0175-combine-two-tables) |
 | [0181-employees-earning-more-than-their-managers](https://github.com/snehasharma9326-commits/Leetcode_Problems/tree/master/0181-employees-earning-more-than-their-managers) |
+| [0182-duplicate-emails](https://github.com/snehasharma9326-commits/Leetcode_Problems/tree/master/0182-duplicate-emails) |
 | [3521-find-product-recommendation-pairs](https://github.com/snehasharma9326-commits/Leetcode_Problems/tree/master/3521-find-product-recommendation-pairs) |
 <!---LeetCode Topics End-->
